@@ -8,7 +8,7 @@ the same line on every run.
 
 import os
 
-LINE = "hotfix: revert Friday deploy, checkout restored"
+LINE = "hotfix: Friday 5pm deploy reverted, checkout back online"
 
 
 def main() -> None:
